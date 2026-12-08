@@ -2,7 +2,7 @@
 
 ### 🚀 IT Student | Aspiring Data Scientist | Competitive Programmer
 
-I am a first-year Information Technologies student at **International Burch University** with a passion for data-driven insights and algorithmic problem-solving.
+I am a second-year Information Technologies student at **International Burch University** with a passion for data-driven insights and algorithmic problem-solving.
 
 - 🏆 **BHOI Top 25** Nationally (Bosnian-Herzegovinian Olympiad in Informatics 2025).
 - 🎓 **Valedictorian** of my high school class.
